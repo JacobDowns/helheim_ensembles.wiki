@@ -21,3 +21,8 @@ cd $ISSM_DIR/externalpackages/m1qn3
 cd $ISSM_DIR/externalpackages/triangle
 ./install-linux.sh
 ```
+After running external dependencies, run the following:
+```
+source $ISSM_DIR/etc/environment.sh 
+```
+
