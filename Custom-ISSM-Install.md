@@ -26,3 +26,9 @@ After running external dependencies, run the following:
 source $ISSM_DIR/etc/environment.sh 
 ```
 
+Now you can compile ISSM.
+```
+cd $ISSM_DIR
+autoreconf -ivf 
+```
+
